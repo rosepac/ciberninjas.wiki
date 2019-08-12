@@ -1,3 +1,3 @@
-* Uno
+[[Inicio]]
 * Dos
 * Tres
