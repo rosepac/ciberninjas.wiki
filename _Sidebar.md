@@ -1,3 +1,1 @@
 [[Cursos]]
-* Dos
-* Tres
