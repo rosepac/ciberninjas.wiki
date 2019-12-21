@@ -1,3 +1,3 @@
-==== Bienvenidos a la Wiki Ciberninjas! ====
+# Bienvenidos a la Wiki Ciberninjas!
 
 🚧 👷‍♀️
