@@ -1,3 +1,3 @@
-[[Principios Básicos]]
-[[Cómo Aportar]]
-[[Cursos]]
+* [[Principios Básicos]]
+* [[Cómo Aportar]]
+* [[Cursos]]
