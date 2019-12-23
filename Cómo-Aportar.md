@@ -2,7 +2,7 @@ Puedes enviarme cualquier enlace de libro en español o de curso gratuito al cor
 
 Si conoces el uso de github, puedes crear un commit a través de los enlaces que se adjuntaran al final de este documento.
 
-La única modificación añadida que debes incluir es el código ```{:target="_blank"} al final del enlace. Los enlaces están organizados por temáticas, por tanto se le debe de buscar la temática adecuada y a posteriorí; procurar que este colocado de forma alfabética dentro de esa temática.
+La única modificación añadida que debes incluir es el código ```{:target="_blank"}``` al final del enlace. Los enlaces están organizados por temáticas, por tanto se le debe de buscar la temática adecuada y a posteriorí; procurar que este colocado de forma alfabética dentro de esa temática.
 
 * [Agregar un Libro de Programación o Tecnología](https://github.com/rosepac/ciberninjas/blob/master/_biblioteca/biblioteca-de-programacion-y-tecnologia.md)
 * [Agregar un Curso de Tecnología](https://github.com/rosepac/ciberninjas/blob/master/_biblioteca/cursos-tecnologia.md)
